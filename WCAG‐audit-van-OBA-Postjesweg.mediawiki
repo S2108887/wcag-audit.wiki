@@ -1,2 +1,6 @@
 == Inleiding ==
 Ik moet een WCAG-audit doen van een website. Ik kies [https://oba.nl/nl/locaties/oba-postjesweg de website van OBA Postjesweg].
+
+== Lighthouse-test ==
+
+<img width="841" height="499" alt="Lighthouse-test-oba-postjesweg" src="https://github.com/user-attachments/assets/111b19b9-85ff-46d5-a60f-c0109fecefdf" />
