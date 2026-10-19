@@ -4,3 +4,7 @@ Ik moet een WCAG-audit doen van een website. Ik kies [https://oba.nl/nl/locaties
 == Lighthouse-test ==
 
 <img width="841" height="499" alt="Lighthouse-test-oba-postjesweg" src="https://github.com/user-attachments/assets/111b19b9-85ff-46d5-a60f-c0109fecefdf" />
+
+=== Opvallende geslaagde tests ===
+; No element has a [tabindex] value greater than 0
+: Je kan met het html-attribuut tabindex aangeven in welke volgorde je de de elementen focus wil geven wanneer je de tab-toets gebruikt. Een volgorde die afwijkt van de html-volgorde is voor bepaalde gebruikers frustrerend. Daarom mag je tegenwoordig bij tabindex alleen de waarde 0 gebruiken (standaardvolgorde) of -1 (niet focusbaar met tab-toets). 
