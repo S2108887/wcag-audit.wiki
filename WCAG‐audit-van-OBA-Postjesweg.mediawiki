@@ -7,4 +7,8 @@ Ik moet een WCAG-audit doen van een website. Ik kies [https://oba.nl/nl/locaties
 
 === Opvallende geslaagde tests ===
 ; No element has a [tabindex] value greater than 0
-: Je kan met het html-attribuut tabindex aangeven in welke volgorde je de de elementen focus wil geven wanneer je de tab-toets gebruikt. Een volgorde die afwijkt van de html-volgorde is voor bepaalde gebruikers frustrerend. Daarom mag je tegenwoordig bij tabindex alleen de waarde 0 gebruiken (standaardvolgorde) of -1 (niet focusbaar met tab-toets). 
+: Je kan met het html-attribuut tabindex aangeven in welke volgorde je de de elementen focus wil geven wanneer je de tab-toets gebruikt. Een volgorde die afwijkt van de html-volgorde is voor bepaalde gebruikers frustrerend. Daarom mag je tegenwoordig bij tabindex alleen de waarde 0 gebruiken (standaardvolgorde) of -1 (niet focusbaar met tab-toets).
+
+; Touch targets have sufficient size and spacing
+: Voor elk interactieve element dat je kan aanraken of aanklikken (bijvoorbeeld een link of een knop) moet er genoeg ruimte zijn om het aan te raken. Je moet een cirkel kunnen tekenen met een straal van 12 CSS-pixels en als middelpunt het midden van het aanraakbare element zonder dat deze cirkel een ander aanraakbaar element raakt.
+
