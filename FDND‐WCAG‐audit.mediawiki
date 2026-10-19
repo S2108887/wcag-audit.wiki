@@ -1,3 +1,3 @@
-== Test van OBA postjesweg ==
+== Audit van OBA postjesweg ==
 
-[[Test van OBA postjesweg]]
+[[WCAG-audit van OBA postjesweg]]
