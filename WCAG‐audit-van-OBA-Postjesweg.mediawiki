@@ -49,3 +49,10 @@ Ik moet hier nog meer doen.
 
 ==  interactieve elementen, headings and landmarks ==
 
+=== Interactieve elementen ===
+Alle interactieve elementen hebben een hover-toestand en een focus-toestand. 
+
+Zonder hover lukt het best goed om een interactief element te herkennen. Dit geldt niet voor de links in de footer. Ze krijgen pas een underline wanneer je je muis erop houdt. Op touch-apparaten kan je niet aan de opmaak zien dat het links zijn. Je kan dit wel afleiden uit de context.
+
+Er is een span met de tekst "contact & service". Deze is gestyled alsof het een knop is, maar de knop lijkt niets te doen. In de network-tab van developer-tools zie je wel dat er een request wordt uitgevoerd, maar voor de gebruiker is het alsof er niets gebeurt.
+
