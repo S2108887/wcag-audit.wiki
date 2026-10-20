@@ -15,3 +15,17 @@ Ik moet een WCAG-audit doen van een website. Ik kies [https://oba.nl/nl/locaties
 ; Elements with role="none" or role="presentation" do not have conflicts
 : Als je een element de rol "none" geeft of de rol "presentation", dan geef je aan dat het element wat betreft toegankelijkheid onbelangrijk is. Een screen-reader zou het element dan bijvoorbeeld moeten negeren. Het negeren gebeurt echter niet als het element focusbaar is (bijvoorbeeld omdat het een niet-negatief tabindex-attribuut heeft) of als het een van de [https://www.w3.org/TR/wai-aria-1.1/#global_states globale aria-attributen] heeft.  Nog goed om te weten: de rollen "none" en "presentation" betekenen hetzelfde.
 
+=== Handmatige tests ===
+De volgende tests worden aangeraden door lighthouse
+# Interactive controls are keyboard focusable
+# Interactive elements indicate their purpose and state
+# The page has a logical tab order (!)
+# Visual order on the page follows DOM order
+# User focus is not accidentally trapped in a region
+# The user's focus is directed to new content added to the page
+# HTML5 landmark elements are used to improve navigation
+# Offscreen content is hidden from assistive technology
+# Custom controls have associated labels
+# Custom controls have ARIA roles
+
+Bij test 3, The page has a logical tab order, staat in de beschrijving "Tabbing through the page follows the visual layout. Users cannot focus elements that are offscreen.". Dit laatste kon ik niet vinden in de [https://www.a11yproject.com/checklist/ a11yproject-checklist]. Het is gewoonlijk wel mogelijk om met tab te navigeren naar elementen die momenteel niet in beeld zijn. De checklist-pagina van a11yproject laat je ook navigeren naar elementen die buiten je beeld zitten. De beschrijving in chromium lijkt mij dus verkeerd.
