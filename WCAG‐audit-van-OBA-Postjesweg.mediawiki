@@ -43,9 +43,11 @@ Een deel van de agenda van OBA Postjesweg wordt getoond als een carrousel. Er is
 Deze heeft de tekst "Gallery overslaan", wat stom is, want Gallery is geen Nederlands woord. Het eerste focusbare element achter de carrousel heeft de tekst "bekijk de hele agenda". De hoofdnavigatie zit dan echter bovenop dit element.
 
 == Screen-reader-test ==
-Er is een afbeelding met alt="". Het is de afbeelding rechts van "Kinderboekenweek in Nieuw-West". De tekst links van de afbeelding bevat bijna alle informatie van de afbeelding, dus het is goed om alt="" te gebruiken. Het is wel jammer dat de periode van de kinderboekenweek alleen in de afbeelding staat en niet in de tekst.
+Op mijn computer staat de [https://orca.gnome.org/ Orca-screen-reader]. Ik heb deze gebruikt, maar weet nog niet wat alle functies zijn. Ik kon alle landmarks oproepen met shift + alt + m.
 
-Ik moet hier nog meer doen.
+Er is een afbeelding met alt="". Het is de afbeelding rechts van "Kinderboekenweek in Nieuw-West". De tekst links van de afbeelding bevat bijna alle informatie van de afbeelding, dus het is goed om alt="" te gebruiken. Het is wel jammer dat de periode van de kinderboekenweek alleen in de afbeelding staat en niet in de tekst. 
+
+De interactieve elementen worden in het algemeen wel goed voorgelezen. In de carrousel met daarin de agenda-items is de uitleg bij elk item wel erg lang, maar ik weet niet hoe onhandig dit is.
 
 ==  interactieve elementen, headings en landmarks ==
 
@@ -61,4 +63,4 @@ Het gebruik van headings gaat meestal goed. Alleen in de buurt van de plattegron
 
 Wat betreft landmarks is er een header met nav-secties erin, een main met de hoofdinhoud en een footer. Het ziet er prima uit.
 
-Met de screen-reader kan je alle landmarks oproepen. Het zijn er 6. De rollen zijn banner, navigatie, navigatie, belangrijkste informatie, navigatie, informatie. De banner en de eerste navigatie lijken hetzelfde te zijn. De laatstgenoemde navigatie betreft het kruimelpad.
+Met de screen-reader kan je alle landmarks oproepen. Het zijn er 6. De rollen zijn banner, navigatie, navigatie, belangrijkste informatie, navigatie, informatie. De banner en de eerste navigatie lijken hetzelfde te zijn. De laatstgenoemde navigatie betreft het kruimelpad. Als je naar de belangrijkste informatie gaat, dan kom je helaas ook bij het kruimelpad terecht in plaats van direct achter het kruimelpad. De skip-link aan het begin van de pagina brengt je wel naar de juiste plek.
