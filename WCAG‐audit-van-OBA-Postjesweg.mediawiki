@@ -43,7 +43,9 @@ Een deel van de agenda van OBA Postjesweg wordt getoond als een carrousel. Er is
 Deze heeft de tekst "Gallery overslaan", wat stom is, want Gallery is geen Nederlands woord. Het eerste focusbare element achter de carrousel heeft de tekst "bekijk de hele agenda". De hoofdnavigatie zit dan echter bovenop dit element.
 
 == Screen-reader-test ==
-Dit moet ik nog doen.
+Er is een afbeelding met alt="". Het is de afbeelding rechts van "Kinderboekenweek in Nieuw-West". De tekst links van de afbeelding bevat bijna alle informatie van de afbeelding, dus het is goed om alt="" te gebruiken. Het is wel jammer dat de periode van de kinderboekenweek alleen in de afbeelding staat en niet in de tekst.
+
+Ik moet hier nog meer doen.
 
 ==  interactieve elementen, headings and landmarks ==
 
