@@ -60,3 +60,5 @@ Er is een span met de tekst "contact & service". Deze is gestyled alsof het een 
 Het gebruik van headings gaat meestal goed. Alleen in de buurt van de plattegrond vind ik het niet zo duidelijk. Er is daar een h2 "Openingstijden" en een h3 "Adresgegevens". Ik had verwacht dat ze allebei h2 zouden zijn. Er is een h3 "aanwezig in OBA Postjesweg" waar ik een h2 had verwacht, want het hoort niet bij openingstijden en ook niet bij adresgegevens. De h4 "Toegangkelijkheid" kan best horen bij "aanwezig in OBA Postjesweg", dus het is goed dat diens niveau eentje hoger ligt. Ik had er dus een h3 van gemaakt.
 
 Wat betreft landmarks is er een header met nav-secties erin, een main met de hoofdinhoud en een footer. Het ziet er prima uit.
+
+Met de screen-reader kan je alle landmarks oproepen. Het zijn er 6. De rollen zijn banner, navigatie, navigatie, belangrijkste informatie, navigatie, informatie. De banner en de eerste navigatie lijken hetzelfde te zijn. De laatstgenoemde navigatie betreft het kruimelpad.
