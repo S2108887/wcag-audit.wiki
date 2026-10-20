@@ -35,7 +35,10 @@ De focus-volgorde lijkt goed te gaan. Het is duidelijk waar de focus staat.
 
 Er is een skip-link om de navigatie over te slaan. Hierdoor sla je twee navigaties over: Topnavigatie en Hoofdnavigatie. De tekst van de skip-link is "Naar hoofdinhoud". Deze tekst is echter niet te lezen als het scherm smal is.
 
+Als je in de hoofdnavigatie een categorie opent, zoals Collectie, dan zit de focus gevangen in het bijbehorende menu totdat je op escape drukt. Dit is geen probleem. Modals mogen dit doen zolang er maar een ontsnappingsmogelijkheid is.
+
 Er is geen niet-interactief element met een niet-negatieve tabindex.
 
 Een deel van de agenda van OBA Postjesweg wordt getoond als een carrousel. Er is een skip-link om de carrousel over te slaan.
 Deze heeft de tekst "Gallery overslaan", wat stom is, want Gallery is geen Nederlands woord.
+
