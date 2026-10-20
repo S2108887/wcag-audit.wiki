@@ -40,5 +40,10 @@ Als je in de hoofdnavigatie een categorie opent, zoals Collectie, dan zit de foc
 Er is geen niet-interactief element met een niet-negatieve tabindex.
 
 Een deel van de agenda van OBA Postjesweg wordt getoond als een carrousel. Er is een skip-link om de carrousel over te slaan.
-Deze heeft de tekst "Gallery overslaan", wat stom is, want Gallery is geen Nederlands woord.
+Deze heeft de tekst "Gallery overslaan", wat stom is, want Gallery is geen Nederlands woord. Het eerste focusbare element achter de carrousel heeft de tekst "bekijk de hele agenda". De hoofdnavigatie zit dan echter bovenop dit element.
+
+== Screen-reader-test ==
+Dit moet ik nog doen.
+
+==  interactieve elementen, headings and landmarks ==
 
