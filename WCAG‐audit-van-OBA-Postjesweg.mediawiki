@@ -29,3 +29,8 @@ De volgende tests worden aangeraden door lighthouse
 # Custom controls have ARIA roles
 
 Bij test 3, The page has a logical tab order, staat in de beschrijving "Tabbing through the page follows the visual layout. Users cannot focus elements that are offscreen.". Dit laatste kon ik niet vinden in de [https://www.a11yproject.com/checklist/ a11yproject-checklist]. Het is gewoonlijk wel mogelijk om met tab te navigeren naar elementen die momenteel niet in beeld zijn. De checklist-pagina van a11yproject laat je ook navigeren naar elementen die buiten je beeld zitten. De beschrijving in chromium lijkt mij dus verkeerd.
+
+== Keyboard-test ==
+De focus-volgorde lijkt goed te gaan. Het is duidelijk waar de focus staat.
+
+Er is een skip-link om de navigatie over te slaan. Hierdoor sla je twee navigaties over: Topnavigatie en Hoofdnavigatie. De tekst van de skip-link is "Naar hoofdinhoud". Deze tekst is echter niet te lezen als het scherm smal is.
